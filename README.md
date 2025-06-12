@@ -1,9 +1,5 @@
 # react-python-boilerplate
 
-**Author:** Victor Giers
-
-> ⚠️ **This README.md has been automatically generated using AI and might contain hallucinations or inaccuracies. Please proceed with caution!**
-
 A fullstack boilerplate project combining Python (FastAPI) and React.
 
 ## Features
@@ -40,3 +36,8 @@ A fullstack boilerplate project combining Python (FastAPI) and React.
 
 ## License
 This project is licensed under the MIT License.
+
+
+**Author:** Victor Giers
+
+> ⚠️ **This README.md has been automatically generated using AI and might contain hallucinations or inaccuracies. Please proceed with caution!**
