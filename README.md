@@ -6,8 +6,6 @@
 
 # react-python-boilerplate
 
-**Author:** Unknown
-
 A fullstack boilerplate project combining Python (FastAPI) and React.
 
 ## Features
