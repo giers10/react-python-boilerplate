@@ -4,8 +4,6 @@
 
 > ⚠️ **This README.md has been automatically generated using AI and might contain hallucinations or inaccuracies. Please proceed with caution!**
 
-# react-python-boilerplate
-
 A fullstack boilerplate project combining Python (FastAPI) and React.
 
 ## Features
