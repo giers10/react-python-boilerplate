@@ -1,6 +1,6 @@
 # react-python-boilerplate
 
-**Author:** Unknown
+**Author:** Victor Giers
 
 > ⚠️ **This README.md has been automatically generated using AI and might contain hallucinations or inaccuracies. Please proceed with caution!**
 
