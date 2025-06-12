@@ -19,21 +19,28 @@ A fullstack boilerplate project combining Python (FastAPI) and React.
 ### Setup
 1. Clone the repository.
 2. Navigate to the project directory.
-3. Create a virtual environment for the backend:
-   ```bash
-   cd react-python-boilerplate/backend && python3 -m venv venv && source venv/bin/activate && pip install -r requirements.txt
-   
-4. Start the backend server:
-   ```bash
+   ```
+   cd react-python-boilerplate
+   ```
+3. Run the script:
+   ```
+   python create_boilerplate.py
+   ```
+4. Create a virtual environment and install dependencies for the backend:  
+   ```
+   cd fullstack-app/backend && python3 -m venv venv && source venv/bin/activate && pip install -r requirements.txt
+   ```
+6. Start the backend server:  
+   ```
    uvicorn main:app --reload
-   
+   ```
 
-5. Navigate to the frontend directory and start the Vite development server:
-   ```bash
+6. Navigate to the frontend directory and start the Vite development server:  
+   ```
    cd ../frontend && npm run dev
-   
+   ```
 
-6. Open your browser and visit `http://localhost:5173` to see the application.
+7. Open your browser and visit `http://localhost:5173` to see the application.
 
 ## License
 This project is licensed under the MIT License.
